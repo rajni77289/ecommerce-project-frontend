@@ -1,6 +1,6 @@
 import React, { useEffect, useState } from "react";
 import API from "./API/API";
-import { UserRound, ArrowLeft,  } from "lucide-react";
+import { UserRound, ArrowLeft, } from "lucide-react";
 import { Link } from "react-router-dom";
 import Layout from "../layout/Layout";
 
@@ -230,81 +230,83 @@ const Profile = () => {
                 <div className="grid grid-cols-1 md:grid-cols-2 gap-5">
 
                   {/* Orders */}
-                  <div className="bg-white rounded-3xl p-6 shadow-sm hover:shadow-lg transition cursor-pointer">
+                  <Link to={'/orders'}>
+                    <div className="bg-white rounded-3xl p-6 shadow-sm hover:shadow-lg transition cursor-pointer">
 
-                    <div className="flex justify-between items-start">
+                      <div className="flex justify-between items-start">
 
-                      <div className="w-14 h-14 rounded-2xl bg-blue-50 flex items-center justify-center text-2xl">
-                        📦
+                        <div className="w-14 h-14 rounded-2xl bg-blue-50 flex items-center justify-center text-2xl">
+                          📦
+                        </div>
+
+                        <span className="text-gray-400 text-xl">
+                          →
+                        </span>
+
                       </div>
 
-                      <span className="text-gray-400 text-xl">
-                        →
-                      </span>
+                      <h3 className="font-bold text-lg mt-5">
+                        My Orders
+                      </h3>
+
+                      <p className="text-gray-500 text-sm mt-1">
+                        View and track your orders
+                      </p>
 
                     </div>
-
-                    <h3 className="font-bold text-lg mt-5">
-                      <Link to={'/orders'}>My Orders</Link>
-                    </h3>
-
-                    <p className="text-gray-500 text-sm mt-1">
-                      View and track your orders
-                    </p>
-
-                  </div>
-
-
+                  </Link>
                   {/* Wishlist */}
-                  <div className="bg-white rounded-3xl p-6 shadow-sm hover:shadow-lg transition cursor-pointer">
+                  <Link to={'/wishlist'}>
+                    <div className="bg-white rounded-3xl p-6 shadow-sm hover:shadow-lg transition cursor-pointer">
 
-                    <div className="flex justify-between items-start">
+                      <div className="flex justify-between items-start">
 
-                      <div className="w-14 h-14 rounded-2xl bg-pink-50 flex items-center justify-center text-2xl">
-                        ❤️
+                        <div className="w-14 h-14 rounded-2xl bg-pink-50 flex items-center justify-center text-2xl">
+                          ❤️
+                        </div>
+
+                        <span className="text-gray-400 text-xl">
+                          →
+                        </span>
+
                       </div>
 
-                      <span className="text-gray-400 text-xl">
-                        →
-                      </span>
+                      <h3 className="font-bold text-lg mt-5">
+                        Wishlist
+                      </h3>
+
+                      <p className="text-gray-500 text-sm mt-1">
+                        Products you saved
+                      </p>
 
                     </div>
-
-                    <h3 className="font-bold text-lg mt-5">
-                      <Link to={'/wishlist'}>Wishlist</Link>
-                    </h3>
-
-                    <p className="text-gray-500 text-sm mt-1">
-                      Products you saved
-                    </p>
-
-                  </div>
-
-
+                  </Link>
                   {/* Address */}
-                  <div className="bg-white rounded-3xl p-6 shadow-sm hover:shadow-lg transition cursor-pointer">
+                  <Link to={'/address'}>
+                    <div className="bg-white rounded-3xl p-6 shadow-sm hover:shadow-lg transition cursor-pointer">
 
-                    <div className="flex justify-between items-start">
+                      <div className="flex justify-between items-start">
 
-                      <div className="w-14 h-14 rounded-2xl bg-green-50 flex items-center justify-center text-2xl">
-                        📍
+                        <div className="w-14 h-14 rounded-2xl bg-green-50 flex items-center justify-center text-2xl">
+                          📍
+                        </div>
+
+                        <span className="text-gray-400 text-xl">
+                          →
+                        </span>
+
                       </div>
 
-                      <span className="text-gray-400 text-xl">
-                        →
-                      </span>
+                      <h3 className="font-bold text-lg mt-5">
+                        My Address
+                      </h3>
+
+                      <p className="text-gray-500 text-sm mt-1">
+                        Manage your delivery addresses
+                      </p>
 
                     </div>
-
-                    <h3 className="font-bold text-lg mt-5">
-                      My Address
-                    </h3>
-
-                    <p className="text-gray-500 text-sm mt-1">
-                      Manage your delivery addresses
-                    </p>
-
-                  </div>
+                  </Link>
 
 
                   {/* Settings */}

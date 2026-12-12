@@ -19,6 +19,7 @@ import API from './components/API/API'
 import OrderDetails from './features/MyOrderDetails'
 import Wishlist from './features/Wishlist'
 import ProfileEdit from './components/EditProfile';
+import Address from './features/Address';
 
 function App() {
   // const [count, setCount] = useState(0)
@@ -56,6 +57,7 @@ function App() {
         <Route path="/order/:id" element={<OrderDetails />}/>
         <Route path="/wishlist" element={<Wishlist/>}/>
         <Route path='/ProfileEdit/:id' element={<ProfileEdit/>}/>
+        <Route path='/address' element={<Address/>}/>
         </Routes>
       </BrowserRouter>
     </>

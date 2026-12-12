@@ -294,8 +294,8 @@ export default function CartPage() {
 
                                         {/* IMAGE */}
 
-                                        <img
-                                            src={`${API.defaults.baseURL}/uploadimage/${item.item?.images?.[0]}`}
+                                        {/* <img
+                                            src={`${API.defaults.baseURL}uploadimage/${item.item?.images?.[0]}`}
                                             alt={item.item?.name}
                                             className="
                                                 w-44
@@ -305,7 +305,14 @@ export default function CartPage() {
                                                 rounded-xl
                                                 p-3
                                             "
-                                        />
+                                        /> */}
+                                        <div className="w-44 h-44 flex items-center justify-center shrink-0">
+  <img
+    src={`${API.defaults.baseURL}uploadimage/${item.item?.images?.[0]}`}
+    alt={item.item?.name}
+    className="w-full h-full object-contain object-center"
+  />
+</div>
 
 
                                         <div className="flex-1">

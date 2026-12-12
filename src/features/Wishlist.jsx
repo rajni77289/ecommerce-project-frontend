@@ -13,7 +13,7 @@ function Wishlist() {
       const res = await API.get("/api/wishlist");
       setWishlist(res.data.data);
     } catch (error) {
-      console.log(error);
+      // console.log(error);
     }
   };
 
@@ -44,9 +44,12 @@ function Wishlist() {
           >
             <div className="relative">
               <img
-                src={`${API.defaults.baseURL}/uploadimage/${p?.images?.[0]}`}
+              src={`${API.defaults.baseURL}uploadimage/${p?.images?.[0]}`}
+  alt={p.name}
+
+                // src={`${API.defaults.baseURL}uploadimage/${p?.images?.[0]}`}
                 className="w-full h-52 object-cover rounded-lg"
-                alt={p.name}
+                // alt={p.name}
               />
 
               <button
